@@ -2,6 +2,8 @@
 
 Thomas Shanahan · [ORCID 0009-0002-8914-5603](https://orcid.org/0009-0002-8914-5603)
 
+Archived release [v1.0.0](https://github.com/tee-20190/bounded-literal-hypergraph-degree/releases/tag/v1.0.0) · DOI [10.5281/zenodo.25735685](https://doi.org/10.5281/zenodo.25735685) · commit `9e7ede93dfd623f9cbdbce92c97638753c42841f`
+
 A literal is a variable together with a prescribed value. For a fixed bound b on shared literals and all sufficiently large word length m, the paper proves a counting bound for assignments avoiding forbidden words under an average-load condition with leading term r^(m-b) log m. The statement is uniform in the alphabet size r. For b >= 2 it improves on the plain local lemma only when r^(b-1) = O(m log m).
 
 [Read the manuscript](paper.md) · [LaTeX source](src/paper.tex) · [Verification guide](code/VERIFICATION_README.md) · [Lean status](lean/README.md)

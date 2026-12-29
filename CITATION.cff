@@ -7,6 +7,10 @@ authors:
     given-names: Thomas
     affiliation: Independent
     orcid: "https://orcid.org/0009-0002-8914-5603"
+version: "1.0.0"
+doi: "10.5281/zenodo.25735685"
+commit: "9e7ede93dfd623f9cbdbce92c97638753c42841f"
+date-released: "2026-12-29"
 repository-code: "https://github.com/tee-20190/bounded-literal-hypergraph-degree"
 license: MIT
 keywords:
