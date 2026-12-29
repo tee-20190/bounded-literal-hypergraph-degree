@@ -1,0 +1,20 @@
+{
+  "title": "A Full Logarithmic Degree Bound for Constraints with Bounded Literal Intersections",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Shanahan, Thomas",
+      "affiliation": "Independent",
+      "orcid": "0009-0002-8914-5603"
+    }
+  ],
+  "description": "A literal is a variable together with a prescribed value. For a fixed bound b on shared literals and all sufficiently large word length m, the paper proves a counting bound for assignments avoiding forbidden words under an average-load condition with leading term r^(m-b) log m. The statement is uniform in the alphabet size r. For b >= 2 it improves on the plain local lemma only when r^(b-1) = O(m log m). Thomas Shanahan directed this research. AI systems assisted with mathematical arguments, drafting, verification programs and error checking. The manuscript has not been peer reviewed. Computational checks cover selected finite instances and identities.",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "keywords": [
+    "extremal combinatorics",
+    "local lemma"
+  ],
+  "notes": "Code is licensed under MIT. Documentation and data are licensed under CC BY 4.0. The manuscript is copyright Thomas Shanahan, all rights reserved. Repository: https://github.com/tee-20190/bounded-literal-hypergraph-degree"
+}
